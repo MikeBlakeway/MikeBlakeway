@@ -37,4 +37,4 @@ Platform  Supabase · Docker · GCP · Vercel · CI/CD · ISO 27001 · PCI DSS 4
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/michaelblakeway) · Manchester, UK
+Manchester, UK
